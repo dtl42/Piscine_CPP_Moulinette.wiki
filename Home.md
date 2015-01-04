@@ -1,0 +1,1 @@
+Welcome to the Piscine_CPP_Moulinette wiki!
